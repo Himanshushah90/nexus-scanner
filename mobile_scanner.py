@@ -80,7 +80,7 @@ def process_manual_entry(ref_number, gate_id):
 
 def main():
     st.set_page_config(
-        page_title="Nexus Scanner",
+        page_title="Nexus 2025 QR Scanner",
         page_icon="🎫",
         layout="wide"
     )
